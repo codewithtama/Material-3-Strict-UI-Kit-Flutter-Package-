@@ -6,10 +6,10 @@ A production-ready Flutter package built to enforce **100% compliance with Mater
 
 ## Key Features
 
-*   🛡️ **Zero-Overflow Architecture**: Auto-flexible layouts (`StrictRow`, `StrictColumn`) and typography widgets (`StrictText`) automatically handle overflow contexts, wrapping or clipping text gracefully without crashing your layout.
-*   🎨 **True Material 3 Tokens**: Precision elevation, padding, border radii, and surface tint overlays mapped directly to official Material 3 specifications.
-*   🌓 **Modern Theming System**: Out-of-the-box support for Light, Dark, and custom seed-based ColorSchemes, integrating seamlessly with custom typography scales using **Outfit** as the default typeface.
-*   📱 **Adaptive Layout Components**: Components that adapt beautifully to different device sizes and screen orientations (e.g., adaptive navigation rails and scalable text sizes).
+*   **Zero-Overflow Architecture**: Auto-flexible layouts (`StrictRow`, `StrictColumn`) and typography widgets (`StrictText`) automatically handle overflow contexts, wrapping or clipping text gracefully without crashing your layout.
+*   **True Material 3 Tokens**: Precision elevation, padding, border radii, and surface tint overlays mapped directly to official Material 3 specifications.
+*   **Modern Theming System**: Out-of-the-box support for Light, Dark, and custom seed-based ColorSchemes, integrating seamlessly with custom typography scales using **Outfit** as the default typeface.
+*   **Adaptive Layout Components**: Components that adapt beautifully to different device sizes and screen orientations (e.g., adaptive navigation rails and scalable text sizes).
 
 ---
 
@@ -64,7 +64,7 @@ class MyApp extends StatelessWidget {
 
 ## Component Usage
 
-### 🚀 StrictText ( Ellipsis & Scaling Default )
+### StrictText ( Ellipsis & Scaling Default )
 Wraps standard `Text` with safe defaults: single-line max limit and automatic ellipsis truncation.
 ```dart
 StrictText(
@@ -73,7 +73,7 @@ StrictText(
 )
 ```
 
-### 🚀 StrictRow & StrictColumn
+### StrictRow & StrictColumn
 Rows and columns that automatically wrap text-like elements in a `Flexible` container to prevent layout spillages.
 ```dart
 StrictRow(
@@ -84,7 +84,7 @@ StrictRow(
 )
 ```
 
-### 🚀 StrictCard
+### StrictCard
 Material 3 Cards (Elevated, Filled, Outlined) with auto-clipped top/side media, and text protection.
 ```dart
 StrictCard.elevated(
@@ -101,7 +101,7 @@ StrictCard.elevated(
 )
 ```
 
-### 🚀 StrictListTile
+### StrictListTile
 A list tile that guarantees no horizontal overflow between leading, title/subtitle, and trailing widgets.
 ```dart
 StrictListTile(
@@ -113,7 +113,7 @@ StrictListTile(
 )
 ```
 
-### 🚀 StrictButton
+### StrictButton
 Buttons supporting custom configurations (Filled, Tonal, Outlined, Text, FAB) that auto-wrap label text to prevent rendering exceptions.
 ```dart
 StrictButton.tonal(
