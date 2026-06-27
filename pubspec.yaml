@@ -1,0 +1,17 @@
+name: m3_strict_ui_kit
+description: A strict Material 3 UI Kit for Flutter enforcing a zero-overflow policy, true M3 tokens, and adaptive components.
+version: 1.0.0
+homepage: https://github.com/example/m3_strict_ui_kit
+
+environment:
+  sdk: '>=3.11.5 <4.0.0'
+  flutter: '>=3.16.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
